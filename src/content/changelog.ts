@@ -17,6 +17,18 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2026-12-01',
+		title: 'Every project at its own address',
+		summary: 'Each project now has its own sign-in page, like thinkcrypt-website.mintapp.dev, for the people who use it, and New project is a short step-by-step page.',
+		tag: 'New',
+		items: [
+			'Pick the project’s address when you make it; it’s checked as you type, with a free one offered if it’s taken',
+			'Only that project’s logins sign in at its address, and each address keeps its own sign-in',
+			'Panel users shows the project’s own sign-in address, ready to share',
+			'New project walks you through kind, name and address, options and a final review',
+		],
+	},
+	{
 		date: '2026-11-24',
 		title: 'Report rules: pairs, linked values and calculated columns',
 		summary: 'Summary reports can now answer questions like “how many days of each leave type has every employee got left this year?”.',
