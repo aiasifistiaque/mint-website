@@ -382,6 +382,19 @@ export const RELEASES: Release[] = [
 		],
 	},
 	{
+		date: '2026-10-20',
+		title: 'SSLCommerz and bKash at checkout',
+		summary: 'Shops in Bangladesh can now take payments through their own SSLCommerz store and bKash merchant account, beside Stripe.',
+		tag: 'New',
+		items: [
+			'Payments has SSLCommerz and bKash: paste your own merchant details, pick sandbox or live, switch each on or off',
+			'SSLCommerz takes cards, bKash, Nagad, Rocket and internet banking on its own page; bKash takes payments straight from the buyer’s wallet',
+			'Check your details with the provider in one click before you go live',
+			'The Checkout widget lets buyers pick how to pay; orders turn Paid only after MINT’s server has asked the provider',
+			'The payments list shows how each order was paid, and why one is waiting or failed',
+		],
+	},
+	{
 		date: '2026-10-19',
 		title: 'Customer sign-in, right on your API',
 		summary: 'Every project’s API signs customers up and in from the start. Now you can see those endpoints, set them up, and give each customer just their own data.',

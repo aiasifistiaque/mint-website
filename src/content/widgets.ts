@@ -31,7 +31,7 @@ export const WIDGET_POINTS = [
 	'A live preview of your changes before you save',
 ];
 
-/** Payments, by the organization's country (Checkout, next). */
+/** Payments, by the organization's country — all three live in Checkout. */
 export const PAYMENT_PROVIDERS = [
 	{ name: 'Stripe', where: 'Everywhere' },
 	{ name: 'SSLCommerz', where: 'Bangladesh' },

@@ -37,7 +37,7 @@ export const FAQ = [
 	},
 	{
 		q: 'Can my website take payments?',
-		a: 'That’s next. A cart and checkout widget are being built now. Payments will go to your own merchant account, and your organization’s country decides which providers you can use: Stripe everywhere, plus SSLCommerz and bKash in Bangladesh. Sign-in already works today.',
+		a: 'Yes. Add the cart and checkout widgets and the money goes straight to your own merchant account — MINT never holds it. Your organization’s country decides which providers you can use: Stripe everywhere, plus SSLCommerz and bKash in Bangladesh. Cash on delivery and bank transfer are next.',
 	},
 	{
 		q: 'Why a waitlist?',
