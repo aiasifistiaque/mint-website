@@ -372,3 +372,38 @@ b {
 		animation: none;
 	}
 }
+
+/* Long-form policy text (privacy page): paragraphs, lists, small subheads. */
+.policy > * + * {
+	margin-top: 1rem;
+}
+.policy h3 {
+	margin-top: 1.75rem;
+	font-size: 12px;
+	font-weight: 300;
+	letter-spacing: 0.14em;
+	color: var(--color-fg);
+}
+.policy ul,
+.policy ol {
+	padding-left: 1.25rem;
+}
+.policy ul {
+	list-style: disc;
+}
+.policy ol {
+	list-style: decimal;
+}
+.policy li + li {
+	margin-top: 0.6rem;
+}
+.policy li::marker {
+	color: var(--color-faint);
+}
+.policy code {
+	font-family: var(--font-mono);
+	font-size: 0.85em;
+	padding: 0.1em 0.4em;
+	border-radius: 6px;
+	background: var(--color-subtle, rgba(127, 127, 127, 0.12));
+}
