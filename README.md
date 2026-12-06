@@ -22,7 +22,7 @@ npm run dev                  # http://localhost:3100
 |---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | Canonical URLs, sitemap, Open Graph | `https://mintapp.shop` |
 | `NEXT_PUBLIC_APP_URL` | The MINT app (tenant panel) — used for Create account when signups open | `https://app.mintapp.shop` |
-| `NEXT_PUBLIC_API_URL` | The backend root; the waitlist posts to `<api>/public/waitlist` | `https://api.mintapp.shop` |
+| `NEXT_PUBLIC_API_URL` | The backend root; the waitlist posts to `<api>/public/waitlist` | `https://api.mintapp.cloud` |
 | `NEXT_PUBLIC_SIGNUPS_OPEN` | `true` adds "Create account" next to "Join the waitlist" | `false` |
 
 ## Pages

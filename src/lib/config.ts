@@ -12,7 +12,7 @@ export const SITE_URL = trim(process.env.NEXT_PUBLIC_SITE_URL || 'https://mintap
 export const APP_URL = trim(process.env.NEXT_PUBLIC_APP_URL || 'https://app.mintapp.shop');
 
 /** The backend's root; the waitlist form posts to `${API_URL}/public/waitlist`. */
-export const API_URL = trim(process.env.NEXT_PUBLIC_API_URL || 'https://api.mintapp.shop');
+export const API_URL = trim(process.env.NEXT_PUBLIC_API_URL || 'https://api.mintapp.cloud');
 
 /** Once sign-ups are open, "Create account" shows next to "Join the waitlist". */
 export const SIGNUPS_OPEN = process.env.NEXT_PUBLIC_SIGNUPS_OPEN === 'true';

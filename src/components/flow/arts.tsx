@@ -63,7 +63,7 @@ const ConnectArt = () => (
 					<Chip tone='green'>Can build</Chip>
 				</span>
 			</div>
-			<p className='mt-2 truncate rounded-md bg-subtle px-2.5 py-1.5 font-mono text-[10.5px] text-muted'>https://api.mintapp.shop/tenant/mcp/••••••••••••</p>
+			<p className='mt-2 truncate rounded-md bg-subtle px-2.5 py-1.5 font-mono text-[10.5px] text-muted'>https://api.mintapp.cloud/tenant/mcp/••••••••••••</p>
 			<p className='mt-1.5 text-[10.5px] text-faint'>One project · acts as you · last used 2 min ago</p>
 		</div>
 		<Label>Add it to your assistant</Label>
@@ -339,7 +339,7 @@ const PublicArt = () => (
 			</div>
 		))}
 		<p className='mt-3 truncate rounded-md bg-subtle px-2.5 py-1.5 font-mono text-[10.5px] text-muted'>
-			GET https://api.mintapp.shop/public/api/rooms?apiKey=mint_pk_…
+			GET https://api.mintapp.cloud/public/api/rooms?apiKey=mint_pk_…
 		</p>
 	</Frame>
 );

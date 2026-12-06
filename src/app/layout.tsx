@@ -80,7 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 				<Fabs />
 				{/* MINT's own visitor analytics, read in the "MINT" project (mintapp.shop). The key is publishable. */}
 				<Script
-					src='https://mint-c5e1255519fc.herokuapp.com/public/track.js'
+					src='https://api.mintapp.cloud/public/track.js'
 					data-key='mint_pk_5d363dac497dc0f3e5fe7c39a2d09105'
 					strategy='afterInteractive'
 				/>
