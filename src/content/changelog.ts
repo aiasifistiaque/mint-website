@@ -17,6 +17,19 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2026-12-06',
+		title: 'Connect a site on Vercel',
+		summary: 'Sites on Vercel get link previews, redirects, robots.txt and sitemap from MINT — paste a Vercel token, no DNS change, no redeploy.',
+		tag: 'New',
+		items: [
+			'MINT finds the Vercel project serving your domain and shows what it will add before it changes anything',
+			'It adds a few routing rules first in your project and keeps your own rules exactly as they were',
+			'Facebook, WhatsApp, LinkedIn and X show the title, description and image you set; Google and visitors get your real page',
+			'The tracking snippet loads from your own domain, so ad blockers don’t stop it',
+			'MINT keeps the rules in step when you change redirects, checks them daily, and takes them out again with one press',
+		],
+	},
+	{
 		date: '2026-12-01',
 		title: 'Every project at its own address',
 		summary: 'Each project now has its own sign-in page, like thinkcrypt-website.mintapp.dev, for the people who use it, and New project is a short step-by-step page.',
