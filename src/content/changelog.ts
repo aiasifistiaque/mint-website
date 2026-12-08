@@ -17,6 +17,20 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2026-12-08',
+		title: 'Voice for the AI chatbot',
+		summary: 'Let visitors talk to your chatbot and hear the answer, with a speech service of your own choosing. Add its key on the new Voice tab.',
+		tag: 'New',
+		items: [
+			'A microphone appears in the chat on your website once voice is on; visitors speak, pause, and the bot answers in writing and out loud',
+			'Bring your own speech service: OpenAI, ElevenLabs, Deepgram, Groq, Google Cloud, Azure, Cartesia or AssemblyAI. Each has the steps to get a key, and MINT tests it when you paste it',
+			'Pick who hears and who speaks separately, choose a voice, and press Play a sample before anyone else hears it',
+			'A free option uses the visitor’s own browser, with no key at all',
+			'A daily minutes limit keeps the bill predictable; after it the chat carries on typed',
+			'The Try it chat on the Chatbot page gets a microphone too, so you can check it yourself',
+		],
+	},
+	{
 		date: '2026-12-06',
 		title: 'Connect a site on Vercel',
 		summary: 'Sites on Vercel get link previews, redirects, robots.txt and sitemap from MINT — paste a Vercel token, no DNS change, no redeploy.',
