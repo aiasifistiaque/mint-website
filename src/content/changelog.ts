@@ -17,6 +17,20 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2026-12-15',
+		title: 'Bots on Analytics',
+		summary: 'Search engines, AI crawlers and scripts no longer inflate your visitor numbers — they have their own Bots tab, with every page search engines crawled.',
+		tag: 'New',
+		items: [
+			'Bots are spotted by their name, by browsers driven by software, and by “visitors” coming from cloud servers like Google Cloud and Amazon',
+			'Overview, Visitors and Live now count people only, and Overview says how many bot hits it left out',
+			'The Bots tab shows each bot, its kind — search engines, AI crawlers, SEO tools, link previews, monitors, scripts, cloud servers — and the pages it asked for',
+			'Indexing lists every page Google, Bing and other search engines crawled, and when they last did',
+			'A bot using Google’s or Bing’s name is checked against their real addresses, so fake crawlers are marked Not verified',
+			'With Cloudflare connected, MINT also sees crawlers that never run your page’s scripts',
+		],
+	},
+	{
 		date: '2026-12-08',
 		title: 'Voice for the AI chatbot',
 		summary: 'Let visitors talk to your chatbot and hear the answer, with a speech service of your own choosing. Add its key on the new Voice tab.',
