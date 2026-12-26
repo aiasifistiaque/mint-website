@@ -22,7 +22,7 @@ export const RELEASES: Release[] = [
 		summary: 'Go from one record to the next without returning to the table. Filter the table first and you go through just those records.',
 		tag: 'New',
 		items: [
-			'Prev and Next sit beside the breadcrumb on a record’s page, and fade at either end of the list',
+			'Prev and Next sit at the top right of a record’s page, and fade at either end of the list',
 			'They follow the table you came from: its filters, search and sort, or every record when nothing is filtered',
 			'The tab you have open stays open from record to record, and a refresh or a shared link keeps the same list',
 			'Fixed: a table sorted by a value many records share, like a status, could repeat some rows on its next page and leave others out',
