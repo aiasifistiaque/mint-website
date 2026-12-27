@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMeta({
 	path: '/privacy',
 });
 
-const UPDATED = '1 December 2026';
+const UPDATED = '27 December 2026';
 
 const A = ({ href, children }: { href: string; children: ReactNode }) => (
 	<a
@@ -211,8 +211,8 @@ const SECTIONS: Section[] = [
 					data from live systems, and from backups as they roll over, normally within 30 days.
 				</li>
 				<li>
-					<b>Facebook and Instagram connections and messages</b> until you disconnect the Page, delete the project, or ask us to delete
-					them.
+					<b>Facebook, Instagram and WhatsApp connections</b> until you disconnect them. <b>Their messages</b> until you delete them, which
+					you can do as you disconnect, or until you delete the project or ask us to delete them.
 				</li>
 				<li>
 					<b>Visit statistics</b> for as long as they’re useful for understanding the site; we can delete the records tied to your
@@ -230,12 +230,14 @@ const SECTIONS: Section[] = [
 				<ol>
 					<li>
 						<b>Disconnect a Page.</b> In your MINT project, open the Facebook and Instagram connection and choose Disconnect. We delete
-						the Page’s access token and its stored conversations.
+						the Page’s access token, and you choose whether to delete its stored conversations too. If you don’t, they stay in your project
+						until you delete them. A WhatsApp number works the same way.
 					</li>
 					<li>
 						<b>Remove Mint Social from Facebook.</b> In Facebook, go to Settings → Apps and Websites, find <i>Mint Social</i> and choose
-						Remove. Facebook tells us, and we delete the connection data and messages tied to your Facebook user. Instagram has the
-						same under Settings → Apps and websites.
+						Remove. Facebook tells us, and the connections you made stop working. If you also ask Facebook to have your data deleted, we
+						delete those connections and their access tokens. Conversations a business had with its customers stay with that business
+						until it deletes them, or you ask us to. Instagram has the same under Settings → Apps and websites.
 					</li>
 					<li>
 						<b>Ask us.</b> Message us on <A href={WHATSAPP_URL}>WhatsApp</A>, or reply to any email we’ve sent you, saying what to
