@@ -17,6 +17,22 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2026-12-30',
+		title: 'SMS marketing',
+		summary: 'Add Marketing to a project from the Widgets page and send SMS campaigns to your customers, with your own BulkSMSBD account in Bangladesh.',
+		tag: 'New',
+		items: [
+			'A short setup: connect BulkSMSBD, send yourself a test, choose your sending hours — then a Marketing section appears in the sidebar',
+			'Contacts from Excel, CSV, a pasted list, or a page you already have, like Customers, which keeps them up to date',
+			'Groups you fill yourself, or that fill themselves from rules like “City is Dhaka”',
+			'Write in Bangla or English with each person’s name in it, and see words, characters, how many SMS it is and about what it costs before you send',
+			'Send now with a minute to undo, or pick a time; campaigns stay inside your sending hours and nobody gets one twice',
+			'A dashboard, a calendar you can drag campaigns on, and a report of who opened your link',
+			'Every SMS has a stop link, and people who stop are left out from then on',
+			'Email campaigns and SMS for other countries are next',
+		],
+	},
+	{
 		date: '2026-12-26',
 		title: 'Previous and Next on every record',
 		summary: 'Go from one record to the next without returning to the table. Filter the table first and you go through just those records.',

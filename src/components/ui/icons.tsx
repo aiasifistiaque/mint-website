@@ -62,6 +62,7 @@ import {
 	List as PhList,
 	ListChecks as PhListChecks,
 	LockSimple as PhLockSimple,
+	Megaphone as PhMegaphone,
 	MagicWand as PhMagicWand,
 	MagnifyingGlass as PhMagnifyingGlass,
 	Minus as PhMinus,
@@ -176,6 +177,7 @@ export const ListChecks = make(PhListChecks, 'duotone');
 export const ListTree = make(PhTreeStructure, 'duotone');
 export const Loader2 = make(PhCircleNotch, 'bold');
 export const Lock = make(PhLockSimple, 'duotone');
+export const Megaphone = make(PhMegaphone, 'duotone');
 export const Mail = make(PhEnvelopeSimple, 'duotone');
 export const MailOpen = make(PhEnvelopeOpen, 'duotone');
 export const Menu = make(PhList, 'bold');
