@@ -17,6 +17,22 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2027-01-01',
+		title: 'Email marketing',
+		summary: 'Marketing now sends email too. Design one in your own look, send it from your own email account, and see who clicked — with the same contacts and groups as SMS.',
+		tag: 'New',
+		items: [
+			'Choose email, SMS or both when you add Marketing, or add email later in Marketing → Settings',
+			'Start from a quick form, one of 12 ready designs in English or Bangla, an email you saved, or a blank page',
+			'A designer you type in: drag in pictures, buttons, columns and your store’s products; it saves by itself, with undo',
+			'Your logo, colours and footer come from your brand, set once',
+			'See it on a computer and a phone with a real contact’s name, send yourself a test, and get told what’s missing before it goes',
+			'Every email has an unsubscribe link, and works with the Unsubscribe button in Gmail and other inboxes',
+			'A report of who opened, clicked and unsubscribed, and email on the dashboard and calendar',
+			'Big campaigns are spread out to stay under your email account’s limits, and MINT checks if your address is ready to reach the inbox',
+		],
+	},
+	{
 		date: '2026-12-30',
 		title: 'SMS marketing',
 		summary: 'Add Marketing to a project from the Widgets page and send SMS campaigns to your customers, with your own BulkSMSBD account in Bangladesh.',

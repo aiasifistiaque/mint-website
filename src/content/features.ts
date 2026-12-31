@@ -166,8 +166,8 @@ export const FEATURE_GROUPS: FeatureGroup[] = [
 			{ icon: Archive, title: 'Archive', body: 'Hide a record everywhere without losing it; bring it back anytime.', guide: 'records#bulk' },
 			{
 				icon: Megaphone,
-				title: 'SMS marketing',
-				body: 'Send SMS campaigns now or at a time you pick — import contacts, make groups, see the count and cost first, and who opened your link. Works in Bangladesh, with your own BulkSMSBD account.',
+				title: 'Email & SMS marketing',
+				body: 'Send campaigns now or at a time you pick — import contacts, make groups, design an email or write an SMS, and see who clicked. Email goes out from your own account; SMS works in Bangladesh, with BulkSMSBD.',
 				guide: 'marketing',
 			},
 			{ icon: Bell, title: 'Notifications', body: 'Hear about what matters: a new sign-up, an order from your site, a shared record.' },
