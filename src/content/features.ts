@@ -167,7 +167,7 @@ export const FEATURE_GROUPS: FeatureGroup[] = [
 			{
 				icon: Megaphone,
 				title: 'Email & SMS marketing',
-				body: 'Send campaigns now or at a time you pick — import contacts, make groups, design an email or write an SMS, and see who clicked. Email goes out from your own account; SMS works in Bangladesh, with BulkSMSBD.',
+				body: 'Send campaigns now or at a time you pick — import contacts or collect them with a sign-up form on your site, make groups, design an email or write an SMS, and see who clicked. Email goes out from your own account; SMS works in Bangladesh, with BulkSMSBD.',
 				guide: 'marketing',
 			},
 			{ icon: Bell, title: 'Notifications', body: 'Hear about what matters: a new sign-up, an order from your site, a shared record.' },
@@ -204,7 +204,7 @@ export const FEATURE_GROUPS: FeatureGroup[] = [
 			{ icon: Server, title: 'API projects', body: 'A project laid out as a back end: its API first, a dashboard of endpoints and recent calls.', guide: 'projects#api' },
 			{ icon: Zap, title: 'Webhooks', body: 'Your server hears about every new, changed or deleted record — signed, retried and logged.', guide: 'public-api#webhooks' },
 			{ icon: UserRound, title: 'Customer accounts', body: 'Sign-up and sign-in for your customers; they see only their own records.', guide: 'customers' },
-			{ icon: Blocks, title: 'Site widgets', body: 'One script tag puts sign-in, a cart and checkout on your own site — styled to match, priced by our server, paid into your own Stripe, SSLCommerz or bKash.', guide: 'widgets' },
+			{ icon: Blocks, title: 'Site widgets', body: 'One script tag puts sign-in, a cart, checkout and a newsletter sign-up form on your own site — styled to match, priced by our server, paid into your own Stripe, SSLCommerz or bKash.', guide: 'widgets' },
 			{
 				icon: Cursor,
 				title: 'Site builder',

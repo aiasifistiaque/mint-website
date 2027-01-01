@@ -18,6 +18,20 @@ export type Release = {
 export const RELEASES: Release[] = [
 	{
 		date: '2027-01-01',
+		title: 'A sign-up form for your website',
+		summary: 'Put a sign-up form on your own site, and the people who fill it in go straight to your marketing contacts, ready for your next campaign.',
+		tag: 'New',
+		items: [
+			'Add it from Widgets → Add a widget → Sign-up form, then paste one line of code where you want it — Marketing has to be on first',
+			'A card, one slim line for a footer, or a button that opens it; every word, your colours, and light or dark are yours to set',
+			'Ask for an email, a phone number or both, and choose the group people join',
+			'People who leave an email get one with a button to confirm, which keeps mistyped and made-up addresses off your list; you can switch this off',
+			'Someone who stopped your emails gets them again only after they confirm it themselves',
+			'Already have your own form? Send people to Marketing from your site’s code or your own server',
+		],
+	},
+	{
+		date: '2027-01-01',
 		title: 'Email marketing',
 		summary: 'Marketing now sends email too. Design one in your own look, send it from your own email account, and see who clicked — with the same contacts and groups as SMS.',
 		tag: 'New',
