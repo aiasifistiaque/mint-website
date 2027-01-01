@@ -12,15 +12,15 @@ export type SiteWidget = { icon: IconType; name: string; body: string; tone: Ton
 
 export const WIDGETS: SiteWidget[] = [
 	{ icon: UserRound, name: 'Login & account', body: 'Sign up, sign in, sign out — as a card or a header button', tone: 'emerald', live: true },
+	{ icon: ShoppingCart, name: 'Cart', body: 'Add-to-cart on any product; follows customers between devices', tone: 'amber', live: true },
+	{ icon: CreditCard, name: 'Checkout & payments', body: 'Priced on the server, paid to your own merchant account', tone: 'rose', live: true },
+	{ icon: Package, name: 'My orders', body: 'A customer’s own orders, with the status your team sets', tone: 'sky', live: true },
+	{ icon: Search, name: 'Search', body: 'Your store’s products as shoppers type — typos and Bangla understood, with filters', tone: 'sky', live: true },
 	{ icon: Mail, name: 'Sign-up form', body: 'Newsletter and SMS sign-ups, straight into your marketing contacts', tone: 'violet', live: true },
-	{ icon: ShoppingCart, name: 'Cart', body: 'Add-to-cart on any product; follows customers between devices', tone: 'amber' },
-	{ icon: CreditCard, name: 'Checkout & payments', body: 'Priced on the server, paid to your own merchant account', tone: 'rose' },
-	{ icon: Package, name: 'My orders', body: 'Order history and tracking in the account', tone: 'sky' },
 	{ icon: MessageSquareText, name: 'Forms', body: 'Contact and other forms, straight into your models', tone: 'rose' },
 	{ icon: CalendarDays, name: 'Booking', body: 'Free slots worked out on the server — no double bookings', tone: 'cyan' },
 	{ icon: WhatsApp, name: 'WhatsApp button', body: 'A floating chat button with a ready message', tone: 'emerald' },
 	{ icon: Cookie, name: 'Cookie consent', body: 'Tracking tags fire only after visitors agree', tone: 'amber' },
-	{ icon: Search, name: 'Search', body: 'Your store’s products as shoppers type — typos, Bangla and meaning understood, with filters', tone: 'sky' },
 ];
 
 /** What every widget gets from the panel. */

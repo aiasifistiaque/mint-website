@@ -292,7 +292,7 @@ export default function Home() {
 							Sign-in, cart, checkout — <Accent warm>one script tag.</Accent>
 						</>
 					}
-					lead='Already have a website, or building one with your AI? Add MINT’s ready-made widgets to it: customer accounts today, with cart, checkout and payments next. Switch them on in the panel, give them your colours, and they run on your data.'
+					lead='Already have a website, or building one with your AI? Add MINT’s ready-made widgets to it: customer accounts, a cart, checkout, order history and a newsletter sign-up form. Switch them on in the panel, give them your colours, and they run on your data.'
 				/>
 				<WidgetKit />
 				<div className='mt-10'>

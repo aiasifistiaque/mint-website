@@ -8,14 +8,16 @@ import { PAYMENT_PROVIDERS, WIDGETS, WIDGET_POINTS } from '@/content/widgets';
 
 /**
  * Widgets for a site you host yourself: a shop page with the widgets placed
- * (sign-in live, the cart marked as next), the two lines that put them there,
+ * (sign-in and the cart), the lines that put them there,
  * and the catalogue — live and next. Content in content/widgets.ts.
  */
 
 const SNIPPET = `<script src="${API_URL}/public/mint.js"
         data-key="mint_pk_…" async></script>
 
-<div data-mint="login" data-layout="button"></div>`;
+<div data-mint="login" data-layout="button"></div>
+<div data-mint="cart"></div>
+<button data-mint-add="PRODUCT_ID">Add</button>`;
 
 /** A bakery's own site with MINT's widgets in it. */
 const ShopMock = () => (
@@ -30,8 +32,9 @@ const ShopMock = () => (
 				<span>Visit</span>
 			</span>
 			<span className='flex items-center gap-1.5'>
-				<span className='relative inline-flex size-7 items-center justify-center rounded-md border border-dashed border-amber-400/70 text-amber-600 dark:text-amber-400'>
+				<span className='relative inline-flex size-7 items-center justify-center rounded-md border border-line bg-bg text-fg ring-2 ring-emerald-400/60 ring-offset-1 ring-offset-bg'>
 					<ShoppingCart className='size-3.5' />
+					<span className='absolute -right-1.5 -top-1.5 inline-flex size-3.5 items-center justify-center rounded-full bg-[#7c2d12] text-[9px] font-medium text-white'>2</span>
 				</span>
 				<span className='rounded-md bg-[#7c2d12] px-2.5 py-1 text-[11px] font-medium text-white ring-2 ring-emerald-400/60 ring-offset-1 ring-offset-bg'>Sign in</span>
 			</span>
@@ -51,7 +54,7 @@ const ShopMock = () => (
 						<p className='truncate text-[11.5px] font-medium'>{n}</p>
 						<div className='mt-1 flex items-center justify-between'>
 							<span className='font-mono text-[10.5px] text-faint'>{p}</span>
-							<span className='rounded border border-dashed border-amber-400/70 px-1.5 text-[9.5px] text-amber-600 dark:text-amber-400'>Add</span>
+							<span className='rounded bg-[#7c2d12] px-1.5 py-px text-[9.5px] font-medium text-white ring-2 ring-emerald-400/60'>Add</span>
 						</div>
 					</div>
 				))}
@@ -69,10 +72,7 @@ const ShopMock = () => (
 		</div>
 		<div className='flex flex-wrap gap-x-4 gap-y-1 border-t border-line px-4 py-2 text-[10.5px] text-faint'>
 			<span className='inline-flex items-center gap-1.5'>
-				<span className='size-2 rounded-full bg-emerald-400' /> Live widget
-			</span>
-			<span className='inline-flex items-center gap-1.5'>
-				<span className='size-2 rounded-full border border-dashed border-amber-500' /> Next: cart & checkout
+				<span className='size-2 rounded-full bg-emerald-400' /> MINT widgets on the bakery’s own page
 			</span>
 		</div>
 	</Frame>

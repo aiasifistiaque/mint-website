@@ -11,7 +11,7 @@ import { API_URL } from '@/lib/config';
 export const metadata: Metadata = pageMeta({
 	title: 'Developers',
 	description:
-		'A back end you didn’t have to write: a REST API per model with paging, sorting, filters and search, customer sign-in with drop-in site widgets, a website content API and cookie-free analytics.',
+		'A back end you didn’t have to write: a REST API per model with paging, sorting, filters and search, customer sign-in, cart and checkout as drop-in site widgets, a website content API and cookie-free analytics.',
 	path: '/developers',
 });
 
@@ -153,7 +153,7 @@ const { doc, total } = await res.json();`}
 									Sign-in for your customers, <Accent warm>in one script tag.</Accent>
 								</>
 							}
-							lead='Add mint.js once and place the Login widget anywhere — a card on an account page or a button in your header. Switch it on, reword it and give it your colours in the panel. Mint gives your scripts the signed-in customer and an authenticated fetch, and each customer only ever sees their own records. Cart, checkout and payments are next.'
+							lead='Add mint.js once and place the Login widget anywhere — a card on an account page or a button in your header. Switch it on, reword it and give it your colours in the panel. Mint gives your scripts the signed-in customer and an authenticated fetch, and each customer only ever sees their own records. The cart, checkout, My orders and a sign-up form go in the same way, and payments go to your own merchant account.'
 						/>
 						<Code
 							label='index.html'
