@@ -167,7 +167,7 @@ export const FEATURE_GROUPS: FeatureGroup[] = [
 			{
 				icon: Megaphone,
 				title: 'Email & SMS marketing',
-				body: 'Send campaigns now or at a time you pick — import contacts or collect them with a sign-up form on your site, make groups, design an email or write an SMS, and see who clicked. Email goes out from your own account; SMS goes through your own BulkSMSBD account in Bangladesh and your own Twilio account in other countries.',
+				body: 'Send campaigns now or at a time you pick — import contacts or collect them with a sign-up form on your site, make groups, design an email or write an SMS, and see who clicked. Email goes out from your own account; SMS goes through your own BulkSMSBD account in Bangladesh, your own Twilio account in other countries, or another SMS company you already use.',
 				guide: 'marketing',
 			},
 			{ icon: Bell, title: 'Notifications', body: 'Hear about what matters: a new sign-up, an order from your site, a shared record.' },

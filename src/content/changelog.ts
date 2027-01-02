@@ -17,6 +17,20 @@ export type Release = {
 
 export const RELEASES: Release[] = [
 	{
+		date: '2027-01-02',
+		title: 'Connect your own SMS company',
+		summary: 'Already have an account with a local SMS company? Connect it to Marketing and send your campaigns through it.',
+		tag: 'New',
+		items: [
+			'Paste the example from the company’s API page and MINT fills in the form; you add your key and sender ID',
+			'Send yourself a test, then pick the part of the company’s answer that shows it worked, so MINT knows who got your SMS',
+			'If the company refuses a whole batch, the campaign pauses and tells you what it said',
+			'Connect up to five companies, each with its own countries, currency and price',
+			'Your balance and whether each SMS was delivered stay in the company’s own panel; people stop your SMS with a link',
+			'It works with companies that take SMS over a secure web address (https), but not with ones that need messages encrypted or only accept a fixed IP address',
+		],
+	},
+	{
 		date: '2027-01-01',
 		title: 'SMS to other countries',
 		summary: 'Connect your own Twilio account and send SMS campaigns outside Bangladesh, next to BulkSMSBD or on its own.',
