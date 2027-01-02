@@ -18,6 +18,21 @@ export type Release = {
 export const RELEASES: Release[] = [
 	{
 		date: '2027-01-01',
+		title: 'SMS to other countries',
+		summary: 'Connect your own Twilio account and send SMS campaigns outside Bangladesh, next to BulkSMSBD or on its own.',
+		tag: 'New',
+		items: [
+			'Add the countries you send to in Marketing → Settings; one campaign can reach all of them, each through its own gateway and at its own price',
+			'Before you connect, MINT tells you what a country asks for, like registering your business in Twilio before you send to the United States',
+			'People get it in their own daytime, whatever time it is where you are',
+			'In the US and Canada people stop by answering STOP, and MINT leaves them out from then on; in most other countries they use a link',
+			'If phone networks in a country block web links, as in India, MINT tells you and leaves people there out of a message that has one',
+			'Through Twilio, the report shows how many SMS were delivered, and why the others weren’t',
+			'Costs in different currencies are shown side by side, before and after you send',
+		],
+	},
+	{
+		date: '2027-01-01',
 		title: 'A sign-up form for your website',
 		summary: 'Put a sign-up form on your own site, and the people who fill it in go straight to your marketing contacts, ready for your next campaign.',
 		tag: 'New',
@@ -59,7 +74,6 @@ export const RELEASES: Release[] = [
 			'Send now with a minute to undo, or pick a time; campaigns stay inside your sending hours and nobody gets one twice',
 			'A dashboard, a calendar you can drag campaigns on, and a report of who opened your link',
 			'Every SMS has a stop link, and people who stop are left out from then on',
-			'Email campaigns and SMS for other countries are next',
 		],
 	},
 	{
